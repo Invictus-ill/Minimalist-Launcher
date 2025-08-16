@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minimal Launcher</string>
+    <string name="create_folder">Create Folder</string>
+    <string name="folder_name">Folder name</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="open">Open</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="app_info">App Info</string>
+    <string name="add_to_folder">Add to Folder</string>
+    <string name="remove_from_folder">Remove from Folder</string>
+    <string name="hide_icons">Hide Icons</string>
+    <string name="show_icons">Show Icons</string>
+    <string name="search_apps">Search apps...</string>
+    <string name="close_search">Close search</string>
+    <string name="main_menu">Main menu</string>
+    <string name="camera_action">Camera/Action button</string>
+</resources>
